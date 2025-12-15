@@ -1,0 +1,35 @@
+1. Запуск всех тестов
+
+# Стандартный запуск
+npm test
+
+# С подробным выводом
+npm test -- --verbose
+
+# Без покрытия (быстрее)
+npm test -- --coverage=false
+
+2. Запуск конкретных тестов
+
+# Только тесты для HomePage
+npm test -- HomePage
+
+# Только тесты для компонентов
+npm test -- components/
+
+# Только тесты для утилит
+npm test -- utils/
+
+# По названию теста
+npm test -- --testNamePattern="форматирует дату"
+
+3. Запуск с покрытием кода
+
+# С отчетом о покрытии
+npm test -- --coverage --watchAll=false
+
+# Сохранить отчет в файл
+npm test -- --coverage --watchAll=false --coverageReporters=text-lcov > coverage.lcov
+
+
+

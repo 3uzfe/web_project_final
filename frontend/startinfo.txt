@@ -1,0 +1,13 @@
+🚀 ЗАПУСК ПРОЕКТА
+
+Backend:
+cd backend  
+npm install
+node index.js
+# Сервер на http://localhost:3001
+
+Frontend:
+cd avia-frontend
+npm install
+npm start
+# Открыть http://localhost:3000
